@@ -15,7 +15,7 @@ pluginId: waters
 		<span class="plugin-card__id">jeegoove</span>
 	</div>
 	</a>
-	<p class="plugin-card__desc">Intégration des thermostats, vannes et thermostat Netatmo dont OpenTherm dans Jeedom. Acquisition des données et exécution des actions via API et webhooks. Compatible plugin mobile.</p>
+	<p class="plugin-card__desc">Plugin Jeedom qui pilote les appareils Govee (lumières, rubans, prises, chauffage, capteurs) via l'API officielle Govee Developer API v2 (cloud), avec option API LAN locale (TCP port 4001) pour un contrôle immédiat, sans Internet et sans quota.</p>
 	<div class="plugin-card__links">
 	<a href="{{site.baseurl}}/plugins/jeegovee/{{page.lang}}">Documentation</a>
 	<a href="{{site.baseurl}}/plugins/jeegovee/{{page.lang}}/changelog">Changelog</a>
