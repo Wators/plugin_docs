@@ -9,7 +9,7 @@ pluginId: waters
 
 <div class="plugin-card">
 	<a class="plugin-card__header" href="{{site.baseurl}}/plugins/jeegovee/{{page.lang}}">
-	<img src="{{site.market}}/filestore/market/plugin/images/naEnergie_icon.png" alt="naEnergie">
+	<img src="{{site.baseurl}}/plugins/jeegovee/images/jeegovee_icon.png" alt="jeegovee">
 	<div>
 		<h2 class="plugin-card__name">JeeGoove</h2>
 		<span class="plugin-card__id">jeegoove</span>
