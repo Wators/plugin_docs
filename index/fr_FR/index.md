@@ -17,8 +17,8 @@ pluginId: waters
 	</a>
 	<p class="plugin-card__desc">Intégration des thermostats, vannes et thermostat Netatmo dont OpenTherm dans Jeedom. Acquisition des données et exécution des actions via API et webhooks. Compatible plugin mobile.</p>
 	<div class="plugin-card__links">
-	<a href="{{site.baseurl}}/plugin-naEnergie/{{page.lang}}">Documentation</a>
-	<a href="{{site.baseurl}}/plugin-naEnergie/{{page.lang}}/changelog">Changelog</a>
+	<a href="{{site.baseurl}}/plugins/jeegovee/{{page.lang}}">Documentation</a>
+	<a href="{{site.baseurl}}/plugins/jeegovee/{{page.lang}}/changelog">Changelog</a>
 	<a href="{{site.market}}/index.php?v=d&plugin_id=3958" target="_blank" rel="noopener">Market ↗</a>
 	</div>
 </div>
