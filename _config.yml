@@ -4,7 +4,7 @@ baseurl: "/plugin_docs"
 url: "/"
 
 sass:
-  sass_dir: assets/css
+  sass_dir: _sass
   style: compressed
 
 markdown: kramdown
@@ -24,7 +24,7 @@ plugins:
   - jekyll-seo-tag
 
 # Site info
-title: "Watots Plugins Documentations"
+title: "Wators Plugins Documentation"
 description: "Documentation des plugins créés par Wators pour la solution domotique Jeedom."
 author: "Wators"
 image: https://www.jeedom.com/site/logo.png
