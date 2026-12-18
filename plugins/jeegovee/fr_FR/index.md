@@ -84,4 +84,4 @@ icon: /plugins/jeegovee/images/jeegovee_icon.png
 </ul>
 
 <h2>Changelog</h2>
-<p>Voir la page <a href="changelog.html">changelog</a>.</p>
+<p>Voir la page <a href="{{ site.baseurl }}/plugins/jeegovee/fr_FR/changelog/">changelog</a>.</p>
