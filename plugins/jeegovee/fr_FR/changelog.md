@@ -3,6 +3,7 @@ layout: default
 lang: fr_FR
 title: Changelog JeeGovee
 pluginId: jeegovee
+permalink: /plugins/jeegovee/fr_FR/changelog/
 ---
 
 <h1>Changelog JeeGovee</h1>
