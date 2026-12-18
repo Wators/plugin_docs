@@ -3,6 +3,7 @@ layout: default
 lang: fr_FR
 title: Changelog JeeGovee
 pluginId: jeegovee
+icon: /plugins/jeegovee/images/jeegovee_icon.png
 permalink: /plugins/jeegovee/fr_FR/changelog/
 ---
 
