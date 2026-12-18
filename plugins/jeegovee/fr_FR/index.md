@@ -3,6 +3,7 @@ layout: default
 lang: fr_FR
 title: JeeGovee
 pluginId: jeegovee
+icon: /plugins/jeegovee/images/jeegovee_icon.png
 ---
 
 <h1>Plugin JeeGovee</h1>
