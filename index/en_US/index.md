@@ -17,4 +17,4 @@ Control your **Govee** devices (LED strips, string lights, light bars) through t
 - LAN mode: direct control over the local network, automatic IP discovery
 
 [English documentation]({{ site.baseurl }}/plugins/jeegovee/en_US.html){: .btn}
-[Changelog]({{ site.baseurl }}/plugins/jeegovee/changelog.html){: .btn .btn-secondary}
+[Changelog]({{ site.baseurl }}/plugins/jeegovee/fr_FR/changelog/){: .btn .btn-secondary}
