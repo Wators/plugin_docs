@@ -1,20 +1,24 @@
+---
+layout: pluginlist
+title: Plugins by Limad44
+lang: fr_FR
+pluginId: limad44
+---
 
+<div class="plugin-grid">
 
-Code
-
-Blame
-Executable File
-·
-440 lines (410 loc) · 20.6 KB
-layout	pluginlist
-title	Plugins by Limad44
-lang	fr_FR
-pluginId	limad44
- naEnergie
-Netatmo Energie
-
-naEnergie
-Intégration des thermostats, vannes et thermostat Netatmo dont OpenTherm dans Jeedom. Acquisition des données et exécution des actions via API et webhooks. Compatible plugin mobile.
-
-Documentation Changelog Market ↗
- netatmoSecurity
+<div class="plugin-card">
+	<a class="plugin-card__header" href="{{site.baseurl}}/plugin-naEnergie/{{page.lang}}">
+	<img src="{{site.market}}/filestore/market/plugin/images/naEnergie_icon.png" alt="naEnergie">
+	<div>
+		<h2 class="plugin-card__name">Netatmo Energie</h2>
+		<span class="plugin-card__id">naEnergie</span>
+	</div>
+	</a>
+	<p class="plugin-card__desc">Intégration des thermostats, vannes et thermostat Netatmo dont OpenTherm dans Jeedom. Acquisition des données et exécution des actions via API et webhooks. Compatible plugin mobile.</p>
+	<div class="plugin-card__links">
+	<a href="{{site.baseurl}}/plugin-naEnergie/{{page.lang}}">Documentation</a>
+	<a href="{{site.baseurl}}/plugin-naEnergie/{{page.lang}}/changelog">Changelog</a>
+	<a href="{{site.market}}/index.php?v=d&plugin_id=3958" target="_blank" rel="noopener">Market ↗</a>
+	</div>
+</div>
