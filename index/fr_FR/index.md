@@ -1,20 +1,42 @@
 ---
 layout: pluginlist
+title: Plugins by Wators
 lang: fr_FR
-title: Documentation des plugins Wators
+pluginId: waters
 ---
 
-# Documentation des plugins Wators
+<div class="plugin-grid">
 
-Plugins créés par **Wators** pour la solution domotique **Jeedom**.
+<div class="plugin-card">
+	<a class="plugin-card__header" href="{{site.baseurl}}/plugins/jeegovee/{{page.lang}}">
+	<img src="{{site.market}}/filestore/market/plugin/images/naEnergie_icon.png" alt="naEnergie">
+	<div>
+		<h2 class="plugin-card__name">JeeGoove</h2>
+		<span class="plugin-card__id">jeegoovespan>
+	</div>
+	</a>
+	<p class="plugin-card__desc">Intégration des thermostats, vannes et thermostat Netatmo dont OpenTherm dans Jeedom. Acquisition des données et exécution des actions via API et webhooks. Compatible plugin mobile.</p>
+	<div class="plugin-card__links">
+	<a href="{{site.baseurl}}/plugin-naEnergie/{{page.lang}}">Documentation</a>
+	<a href="{{site.baseurl}}/plugin-naEnergie/{{page.lang}}/changelog">Changelog</a>
+	<a href="{{site.market}}/index.php?v=d&plugin_id=3958" target="_blank" rel="noopener">Market ↗</a>
+	</div>
+</div>
 
-## JeeGovee
+<div class="plugin-card">
+	<a class="plugin-card__header" href="{{site.baseurl}}/plugin-netatmoSecurity/{{page.lang}}">
+	<img src="{{site.market}}/filestore/market/plugin/images/netatmoSecurity_icon.png" alt="netatmoSecurity">
+	<div>
+		<h2 class="plugin-card__name">Netatmo Sécurité</h2>
+		<span class="plugin-card__id">netatmoSecurity</span>
+	</div>
+	</a>
+	<p class="plugin-card__desc">Gestion des équipements Netatmo-Sécurité et caméras. Sans emails intempestifs. Connexion via API et/ou en local.</p>
+	<div class="plugin-card__links">
+	<a href="{{site.baseurl}}/plugin-netatmoSecurity/{{page.lang}}">Documentation</a>
+	<a href="{{site.baseurl}}/plugin-netatmoSecurity/{{page.lang}}/changelog">Changelog</a>
+	<a href="{{site.market}}/index.php?v=d&plugin_id=4472" target="_blank" rel="noopener">Market ↗</a>
+	</div>
+</div>
 
-Contrôle de vos appareils **Govee** (rubans LED, guirlandes, barres lumineuses) via l'API cloud officielle v2 **et** le contrôle LAN direct (UDP), sans compter dans les quotas cloud.
-
-- Synchronisation automatique des appareils du compte Govee
-- Commandes On/Off, luminosité, couleur, température de blanc, effets/scènes
-- Mode LAN : pilotage direct sur le réseau local, découverte automatique des IP
-
-[Documentation française]({{ site.baseurl }}/plugins/jeegovee/fr_FR.html){: .btn}
-[Changelog]({{ site.baseurl }}/plugins/jeegovee/changelog.html){: .btn .btn-secondary}
+</div><!-- /plugin-grid -->
