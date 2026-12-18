@@ -12,7 +12,7 @@ pluginId: waters
 	<img src="{{site.market}}/filestore/market/plugin/images/naEnergie_icon.png" alt="naEnergie">
 	<div>
 		<h2 class="plugin-card__name">JeeGoove</h2>
-		<span class="plugin-card__id">jeegoovespan>
+		<span class="plugin-card__id">jeegoove</span>
 	</div>
 	</a>
 	<p class="plugin-card__desc">Intégration des thermostats, vannes et thermostat Netatmo dont OpenTherm dans Jeedom. Acquisition des données et exécution des actions via API et webhooks. Compatible plugin mobile.</p>
