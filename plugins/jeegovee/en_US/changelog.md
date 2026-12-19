@@ -13,6 +13,8 @@ permalink: /plugins/jeegovee/en_US/changelog/
 <ul>
   <li><strong>Network resilience</strong> — transient Govee cloud API failures (HTTP 502, SSL timeout) are now logged as warnings instead of errors: a short server-side outage is no longer mistaken for a plugin issue.</li>
   <li><strong>Smoother online status</strong> — a single network failure no longer marks the device offline: 2 consecutive failures are required (counter resets on first success), avoiding false offline alerts at night.</li>
+
+  <li><strong>Per-model equipment icon</strong> — each device automatically gets the official icon of its Govee model (lamp, strip, plug…) as its Jeedom equipment image, with a generic icon for uncovered models. Applied during sync.</li>
 </ul>
 
 <h2>Version 1.3 <span class="tag beta">BETA</span> (17/12/2026)</h2>
