@@ -9,6 +9,12 @@ permalink: /plugins/jeegovee/fr_FR/changelog/
 
 <h1>Changelog JeeGovee</h1>
 
+<h2>Version 1.3.1 <span class="tag beta">BETA</span> (19/12/2026)</h2>
+<ul>
+  <li><strong>Robustesse réseau</strong> — les micro-indisponibilités de l'API cloud Govee (HTTP 502, timeout SSL) sont désormais journalisées en avertissement et non en erreur : une coupure passagère du serveur Govee n'est plus confondue avec un défaut du plugin.</li>
+  <li><strong>Statut « En ligne » lissé</strong> — un unique échec réseau ne bascule plus l'équipement en hors ligne : il faut 2 échecs consécutifs (compteur remis à zéro au premier succès), pour éviter les faux « hors ligne » nocturnes.</li>
+</ul>
+
 <h2>Version 1.3 <span class="tag beta">BETA</span> (17/12/2026)</h2>
 <ul>
   <li><strong>Template mobile dédié</strong> — sur mobile, chaque appareil affiche une tuile compacte pensée pour le doigt : statut, gros interrupteur, curseur de luminosité et pastille couleur (sans pop-up Effet, illisible au doigt).</li>

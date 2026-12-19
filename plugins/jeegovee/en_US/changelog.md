@@ -9,6 +9,12 @@ permalink: /plugins/jeegovee/en_US/changelog/
 
 <h1>JeeGovee Changelog</h1>
 
+<h2>Version 1.3.1 <span class="tag beta">BETA</span> (19/12/2026)</h2>
+<ul>
+  <li><strong>Network resilience</strong> — transient Govee cloud API failures (HTTP 502, SSL timeout) are now logged as warnings instead of errors: a short server-side outage is no longer mistaken for a plugin issue.</li>
+  <li><strong>Smoother online status</strong> — a single network failure no longer marks the device offline: 2 consecutive failures are required (counter resets on first success), avoiding false offline alerts at night.</li>
+</ul>
+
 <h2>Version 1.3 <span class="tag beta">BETA</span> (17/12/2026)</h2>
 <ul>
   <li><strong>Dedicated mobile template</strong> — on mobile, every device shows a compact finger-friendly tile: status, large switch, brightness slider and color dot (without the Effect pop-up, unusable with a finger).</li>
