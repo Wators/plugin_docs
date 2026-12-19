@@ -13,6 +13,8 @@ permalink: /plugins/jeegovee/fr_FR/changelog/
 <ul>
   <li><strong>Robustesse réseau</strong> — les micro-indisponibilités de l'API cloud Govee (HTTP 502, timeout SSL) sont désormais journalisées en avertissement et non en erreur : une coupure passagère du serveur Govee n'est plus confondue avec un défaut du plugin.</li>
   <li><strong>Statut « En ligne » lissé</strong> — un unique échec réseau ne bascule plus l'équipement en hors ligne : il faut 2 échecs consécutifs (compteur remis à zéro au premier succès), pour éviter les faux « hors ligne » nocturnes.</li>
+
+  <li><strong>Icône d'équipement selon le modèle</strong> — chaque appareil reçoit automatiquement l'icône officielle de son modèle Govee (lampe, ruban, prise…) comme image d'équipement Jeedom, avec une icône générique pour les modèles non couverts. Appliqué à la synchronisation, sans écraser les images personnalisées des autres modèles.</li>
 </ul>
 
 <h2>Version 1.3 <span class="tag beta">BETA</span> (17/12/2026)</h2>
